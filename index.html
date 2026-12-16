@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miranibyte Labs — small apps, made with care</title>
+<meta name="description" content="Miranibyte Labs builds small, thoughtful apps: MyMoney Tracker, HabitGate: Level Up, and A Little While.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <span class="wordmark">Miranibyte<span class="dot">.</span>Labs</span>
+    <div class="nav-links">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/monarchlabsapps">GitHub</a>
+    </div>
+  </nav>
+
+  <div class="hero-inner">
+    <h1>Small apps,<br><em>made with care.</em></h1>
+    <p class="tag">Miranibyte Labs is a tiny software lab. We make a few things at a time,
+    finish them properly, and keep them quiet — no ads, no accounts, no noise.</p>
+  </div>
+
+  <!-- night sky: stars + drifting particle, CSS only -->
+  <div class="sky" aria-hidden="true">
+    <span class="star" style="left:8%;top:22%;animation-delay:0s"></span>
+    <span class="star" style="left:18%;top:64%;animation-delay:1.2s"></span>
+    <span class="star" style="left:29%;top:34%;animation-delay:2.4s"></span>
+    <span class="star" style="left:41%;top:14%;animation-delay:0.8s"></span>
+    <span class="star" style="left:55%;top:58%;animation-delay:3.1s"></span>
+    <span class="star" style="left:67%;top:26%;animation-delay:1.7s"></span>
+    <span class="star" style="left:78%;top:48%;animation-delay:2.9s"></span>
+    <span class="star" style="left:88%;top:18%;animation-delay:0.4s"></span>
+    <span class="star" style="left:94%;top:66%;animation-delay:2.1s"></span>
+    <span class="mote"></span>
+    <span class="mote m2"></span>
+  </div>
+  <div class="glow" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="apps" class="apps">
+    <h2>What we've built</h2>
+    <div class="card-grid">
+
+      <article class="card">
+        <div class="art">
+          <svg viewBox="0 0 520 300" role="img" aria-label="MyMoney Tracker artwork: a coin and a rising chart">
+            <defs>
+              <linearGradient id="mmbg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#12241F"/>
+                <stop offset="1" stop-color="#1C3A30"/>
+              </linearGradient>
+            </defs>
+            <rect width="520" height="300" rx="18" fill="url(#mmbg)"/>
+            <g stroke="#FFFFFF" opacity="0.07">
+              <line x1="60" y1="60" x2="60" y2="240"/><line x1="150" y1="60" x2="150" y2="240"/>
+              <line x1="240" y1="60" x2="240" y2="240"/><line x1="330" y1="60" x2="330" y2="240"/>
+              <line x1="420" y1="60" x2="420" y2="240"/>
+              <line x1="40" y1="90" x2="480" y2="90"/><line x1="40" y1="150" x2="480" y2="150"/><line x1="40" y1="210" x2="480" y2="210"/>
+            </g>
+            <g>
+              <rect x="80" y="180" width="44" height="60" rx="6" fill="#8FA36B" opacity="0.85"/>
+              <rect x="168" y="150" width="44" height="90" rx="6" fill="#8FA36B"/>
+              <rect x="256" y="196" width="44" height="44" rx="6" fill="#8FA36B" opacity="0.6"/>
+              <rect x="344" y="118" width="44" height="122" rx="6" fill="#E8B15A"/>
+              <rect x="432" y="88" width="44" height="152" rx="6" fill="#E8B15A" opacity="0.8"/>
+            </g>
+            <circle cx="150" cy="86" r="40" fill="#E8B15A"/>
+            <circle cx="150" cy="86" r="40" fill="none" stroke="#F6D488" stroke-width="3"/>
+            <text x="150" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#3A2E14">&#8377;</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <h3>MyMoney Tracker</h3>
+            <span class="badge">Placeholder</span>
+          </div>
+          <p>A simple, private way to see where your money goes — track it, understand it, move on with your day.</p>
+          <span class="card-link">Details coming soon</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="art">
+          <svg viewBox="0 0 520 300" role="img" aria-label="HabitGate artwork: an XP bar and level-up steps">
+            <defs>
+              <linearGradient id="hgbg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1B1530"/>
+                <stop offset="1" stop-color="#2C2350"/>
+              </linearGradient>
+              <linearGradient id="xp" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#7C6BD9"/>
+                <stop offset="1" stop-color="#B39DFF"/>
+              </linearGradient>
+            </defs>
+            <rect width="520" height="300" rx="18" fill="url(#hgbg)"/>
+            <g>
+              <rect x="70" y="222" width="70" height="30" rx="6" fill="#3A2F66"/>
+              <rect x="160" y="182" width="70" height="70" rx="6" fill="#4A3D80"/>
+              <rect x="250" y="142" width="70" height="110" rx="6" fill="#5A4B99"/>
+              <rect x="340" y="96" width="70" height="156" rx="6" fill="url(#xp)" opacity="0.9"/>
+              <path d="M357 128 L375 146 L393 128" stroke="#F2EFE7" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <rect x="70" y="60" width="380" height="16" rx="8" fill="#241C44" stroke="#3A2F66"/>
+            <rect x="70" y="60" width="266" height="16" rx="8" fill="url(#xp)"/>
+            <circle cx="336" cy="68" r="5" fill="#B39DFF"/>
+            <g fill="#F0EEE2" opacity="0.5">
+              <circle cx="452" cy="46" r="2.5"/><circle cx="470" cy="66" r="2"/><circle cx="444" cy="84" r="1.6"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <h3>HabitGate: Level Up</h3>
+            <span class="badge">Placeholder</span>
+          </div>
+          <p>Build habits that stick by turning them into a game — streaks, XP, and levels that grow with you.</p>
+          <span class="card-link">Details coming soon</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="art">
+          <svg viewBox="0 0 520 300" role="img" aria-label="A Little While artwork: a paper boat drifting on a dusk pond">
+            <defs>
+              <linearGradient id="alwsky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#16222E"/>
+                <stop offset="1" stop-color="#2A3C48"/>
+              </linearGradient>
+              <linearGradient id="alwwater" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#5F8A8F"/>
+                <stop offset="1" stop-color="#3E6468"/>
+              </linearGradient>
+              <radialGradient id="alwglow" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#E8B15A" stop-opacity="0.4"/>
+                <stop offset="1" stop-color="#E8B15A" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="520" height="186" rx="18" fill="url(#alwsky)"/>
+            <rect y="186" width="520" height="114" fill="url(#alwwater)"/>
+            <g fill="url(#alwglow)"><circle cx="366" cy="186" r="80"/></g>
+            <g fill="#F0EEE2">
+              <circle cx="60" cy="40" r="2" opacity="0.5"/><circle cx="140" cy="80" r="1.6" opacity="0.35"/>
+              <circle cx="230" cy="30" r="2.2" opacity="0.55"/><circle cx="450" cy="60" r="2" opacity="0.45"/>
+              <circle cx="480" cy="130" r="1.6" opacity="0.3"/>
+            </g>
+            <path d="M0 186 Q 70 178 140 186 T 280 185 T 420 186 T 520 182 L 520 190 L 0 190 Z" fill="#1C2C32" opacity="0.55"/>
+            <g stroke="#FFFFFF" stroke-linecap="round" fill="none" opacity="0.12">
+              <path d="M110 216 Q 150 212 190 216 T 270 216" stroke-width="3"/>
+              <path d="M300 250 Q 350 244 400 250 T 480 250" stroke-width="3.4"/>
+            </g>
+            <g transform="translate(300,232)">
+              <ellipse cx="0" cy="26" rx="60" ry="11" fill="#102830" opacity="0.18"/>
+              <path d="M-60 0 L60 0 L40 22 L-40 22 Z" fill="#F2EBDD"/>
+              <path d="M-60 0 L60 0 L53 5 L-53 5 Z" fill="#BEB296" opacity="0.75"/>
+              <path d="M-27 0 L0 -30 L27 0 Z" fill="#E9E0CB"/>
+              <path d="M-27 0 L0 -30 L0 0 Z" fill="#F2EBDD"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-head">
+            <h3>A Little While</h3>
+            <span class="badge live">Coming to Google Play</span>
+          </div>
+          <p>Six quiet games for a few calm minutes. Works fully offline — no ads, no accounts, and no internet, by design.</p>
+          <a class="card-link" href="https://monarchlabsapps.github.io/AlilWhile-privacy/">Visit the site</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About the lab</h2>
+    <p>Miranibyte Labs is small on purpose. Every app is built to do one thing well,
+    treat attention and data as yours, and stay out of the way. If an app doesn't
+    need the internet, it doesn't get the internet.</p>
+    <p><a class="button" href="https://github.com/monarchlabsapps">See the code on GitHub</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Miranibyte Labs &middot; built quietly</p>
+</footer>
+
+</body>
+</html>
